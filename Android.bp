@@ -7,7 +7,7 @@ rust_proc_macro {
     name: "liblinkme_impl",
     crate_name: "linkme_impl",
     cargo_env_compat: true,
-    cargo_pkg_version: "0.3.9",
+    cargo_pkg_version: "0.3.10",
     srcs: ["src/lib.rs"],
     edition: "2021",
     rustlibs: [
